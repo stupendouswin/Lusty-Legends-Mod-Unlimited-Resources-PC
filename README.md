@@ -87,3 +87,4 @@ Community forum: https://ero-games.forumotion.com/f27-lusty-legends-hack
 ## Keywords
 
 *lusty legends mod, lusty legends mod download, lusty legends unlocked, lusty legends full version, lusty legends mod menu, lusty legends mod pc, lusty legends mod steam, lusty legends hack, lusty legends unlimited gems, lusty legends all scene, lusty legends*
+ 
